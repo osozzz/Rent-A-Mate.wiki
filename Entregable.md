@@ -1,24 +1,28 @@
-1.	Logo equipo
+1.  Team Logo 
 
 ![image](https://github.com/osozzz/Rent-A-Mate/assets/66627447/462852bf-1bb1-4588-95be-52e5f1d8d7ae)
 
-2.	Modelo verbal definitivo
-El proyecto busca crear una aplicación web de comercio electrónico con el nombre de RentAMate, que servirá como una plataforma integral para el alquiler de casas y apartamentos ya sea como arrendador publicando sus casas o apartamentos, o como arrendatario explorando las diferentes opciones disponibles que tendrá la pagina para que escoja la de su preferencia. Esto con el objetivo de brindar a los usuarios una selección diversa y accesible de opciones de vivienda.
-El alcance del proyecto incluirá el diseño y desarrollo de la aplicación web, así como la implementación de funcionalidades clave como la búsqueda avanzada, la visualización detallada de las propiedades, la gestión de perfiles de usuarios y otras características adicionales como la opción de calificar y dejar comentarios a las propiedades y dueños, la integración de sistemas de pago seguros(hasta donde sea posible) y la capacidad de gestionar listados tanto para vendedores como para arrendadores.
+2. Definitive Verbal Model
 
-Los actores involucrados en el proyecto incluirán al equipo de desarrollo de software, que se encargará del diseño, programación y mantenimiento de la aplicación, así como a los usuarios finales que utilizarán RentAMate para encontrar y gestionar propiedades. También se considerará la participación de vendedores y arrendadores (Probablemente para fines académicos serán datos ficticios)
-El beneficio de esta propuesta radica en la creación de un entorno digital que simplifica y agiliza el proceso de búsqueda y transacción de viviendas, tanto para arrendadores como para arrendatarios. Los usuarios tendrán acceso a una amplia variedad de opciones de vivienda en un solo lugar, lo que les permitirá encontrar la propiedad que mejor se adapte a sus necesidades y preferencias. Además, RentAMate ofrecerá una experiencia de usuario intuitiva y segura, promoviendo la confianza y la satisfacción en todas las interacciones.
+The project aims to create a web-based e-commerce application named RentAMate, which will serve as a comprehensive platform for renting houses and apartments. It will cater to both landlords, who can list their properties, and tenants, who can explore various available options and choose according to their preferences. The goal is to provide users with a diverse and accessible selection of housing options.
 
-3.	Diagrama de clases
-<Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>  
+The project scope will encompass the design and development of the web application, along with the implementation of key functionalities such as advanced search, detailed property viewing, user profile management, and additional features like the option to rate and leave comments on properties and landlords, integration of secure payment systems (wherever possible), and the ability to manage listings for both sellers and landlords.
 
-4.	Diagrama de arquitectura
+The stakeholders involved in the project will include the software development team, responsible for designing, programming, and maintaining the application, as well as end-users who will utilize RentAMate to find and manage properties. Participation from sellers and landlords will also be considered, although for academic purposes, fictitious data may be used.
+
+The benefit of this proposal lies in creating a digital environment that simplifies and streamlines the process of housing search and transactions for both landlords and tenants. Users will have access to a wide variety of housing options in one place, allowing them to find the property that best suits their needs and preferences. Additionally, RentAMate will offer an intuitive and secure user experience, promoting trust and satisfaction in all interactions.
+
+3. Class Diagram
+
+4. Architecture Diagram
 <img width="507" alt="image" src="https://github.com/osozzz/Rent-A-Mate/assets/66627447/3f7ccfe7-4f6d-4116-8c49-df5efb010275">
 
- 
-Explicacion del diagrama:
-Cliente: Representa la interfaz de usuario a través del navegador web o cualquier otro cliente que interactúe con el servidor.
-Servidor: Es donde se ejecuta la lógica del servidor y se almacenan los datos. Se divide en tres capas MVT:
-Capa de Vista (Vistas): Aquí se encuentran las vistas de Django que procesan las solicitudes del cliente y generan las respuestas correspondientes. Las vistas interactúan con los modelos y las plantillas según sea necesario.
-Capa de Modelo (Modelos): Contiene los modelos de Django que definen la estructura y el comportamiento de los datos de la aplicación, como User, Renters, Post, Reviews, Messages, Accommodation, Payment y SavedPost.
-Capa de Plantillas (Templado): Incluye las plantillas HTML que se utilizan para generar las páginas web que se envían al cliente como respuesta a las solicitudes. Estas plantillas pueden contener lógica de presentación y se combinan con datos proporcionados por las vistas antes de ser enviadas al cliente.
+Explanation of the Diagram:
+
+Client: Represents the user interface through the web browser or any other client interacting with the server.
+Server: Where the server logic runs and data is stored. It is divided into three layers MVT:
+View Layer (Views): This layer contains Django views that process client requests and generate corresponding responses. Views interact with models and templates as needed.
+
+Model Layer (Models): Contains Django models that define the structure and behavior of the application's data, such as User, Renters, Post, Reviews, Messages, Accommodation, Payment, and SavedPost.
+
+Template Layer (Templating): Includes HTML templates used to generate web pages sent to the client in response to requests. These templates can contain presentation logic and are combined with data provided by views before being sent to the client.
