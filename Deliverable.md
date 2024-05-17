@@ -1,6 +1,6 @@
 1.  Team Logo 
 
-![image](https://github.com/osozzz/Rent-A-Mate/assets/66627447/462852bf-1bb1-4588-95be-52e5f1d8d7ae)
+![Rent-A-Mate-Logotype](https://github.com/osozzz/Rent-A-Mate/assets/66627447/452f26db-469b-4559-af5c-1e9bc7d7ab3e)
 
 2. Definitive Verbal Model
 
